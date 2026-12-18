@@ -91,7 +91,7 @@
 ```
 **Output:** `3`
 
-## Problem 12 — Hard
+## Problem 12 — makhkhan
 **Problem Statement:** Given two sets, print the values that are in the first set but not the second, followed by the values in the second set but not the first. Print each set on its own line.
 **Input:**
 ```text
@@ -104,7 +104,7 @@
 {5, 6} (any order)
 ```
 
-## Problem 13 — Hard
+## Problem 13 — Halva
 **Problem Statement:** Given two groups of participants, print the number of unique participants who appear in either group.
 **Input:**
 ```text
@@ -113,7 +113,7 @@ Ben Cara Dev Eli
 ```
 **Output:** `5`
 
-## Problem 14 — Hard
+## Problem 14 — makhkhan
 **Problem Statement:** Given a set of required skills and a set of a candidate's skills, print the missing required skills. Print an empty set if none are missing.
 **Input:**
 ```text
